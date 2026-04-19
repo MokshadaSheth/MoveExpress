@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Quote - Movers & Packers</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">
+        <span class="logo-icon">📦</span>
+        <span>MoveExpress</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/booking">Get Quote</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/admin">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Smaller) -->
+  <section style="background: linear-gradient(135deg, var(--primary-color) 0%, #003d99 100%); color: white; padding: 40px 20px; text-align: center;">
+    <div class="container">
+      <h1 style="font-size: 36px; margin-bottom: 10px;">Get Your Free Quote</h1>
+      <p style="font-size: 16px;">Fill in your details to get an estimated cost for your move</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <div class="form-container">
+      <form id="bookingForm">
+        <!-- Personal Information -->
+        <h2 style="margin-bottom: 25px; color: var(--primary-color);">Personal Information</h2>
+        
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+          <div class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" placeholder="9876543210" required>
+          <div class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+          <div class="error-message"></div>
+        </div>
+
+        <!-- Moving Details -->
+        <h2 style="margin: 40px 0 25px 0; color: var(--primary-color);">Moving Details</h2>
+
+        <div class="form-group">
+          <label for="pickupLocation">Pickup Location *</label>
+          <input type="text" id="pickupLocation" name="pickupLocation" placeholder="Enter your current address" required>
+          <div class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="dropLocation">Drop Location *</label>
+          <input type="text" id="dropLocation" name="dropLocation" placeholder="Enter your destination address" required>
+          <div class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="distanceType">Distance Type *</label>
+          <select id="distanceType" name="distanceType" required>
+            <option value="">-- Select Distance Type --</option>
+            <option value="local">Local (Same City)</option>
+            <option value="intercity">Intercity (Different City)</option>
+          </select>
+          <div class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="movingDate">Moving Date *</label>
+          <input type="date" id="movingDate" name="movingDate" required>
+          <div class="error-message"></div>
+        </div>
+
+        <!-- Service Selection -->
+        <h2 style="margin: 40px 0 25px 0; color: var(--primary-color);">Service Selection</h2>
+
+        <div class="form-group">
+          <label for="serviceType">Type of Service *</label>
+          <select id="serviceType" name="serviceType" required>
+            <option value="">-- Select Service --</option>
+            <option value="house-shifting">House Shifting</option>
+            <option value="office-relocation">Office Relocation</option>
+            <option value="vehicle-transport">Vehicle Transport</option>
+          </select>
+          <div class="error-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="itemsDescription">Items Description</label>
+          <textarea id="itemsDescription" name="itemsDescription" placeholder="Describe the items you're moving (e.g., furniture, appliances, boxes, etc. - detailed descriptions help with accurate quotes)"></textarea>
+          <div class="error-message"></div>
+        </div>
+
+        <!-- Cost Estimation -->
+        <div id="costEstimation" class="cost-estimation" style="display: none;">
+          <h3>💰 Estimated Cost</h3>
+          <div class="estimated-cost" id="estimatedCost">₹0</div>
+          <div class="cost-breakdown" id="costBreakdown"></div>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; font-size: 16px; margin-top: 10px;">
+          Submit Booking
+        </button>
+      </form>
+
+      <!-- Info Box -->
+      <div style="background-color: #e3f2fd; padding: 20px; border-radius: 8px; margin-top: 30px; border-left: 4px solid var(--primary-color);">
+        <p style="margin: 0; color: var(--primary-color); font-weight: 500;">
+          ℹ️ Your information is secure. We'll contact you soon to confirm your booking.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About MoveExpress</h3>
+        <p>Your trusted moving partner for safe, reliable, and professional relocation services across the country.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/booking">Get Quote</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Info</h3>
+        <ul>
+          <li>📞 +91-800-1234-567</li>
+          <li>📧 info@moveexpress.com</li>
+          <li>📍 Bangalore, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 MoveExpress. All rights reserved. | Academic Project</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/validation.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/booking.js"></script>
+</body>
+</html>

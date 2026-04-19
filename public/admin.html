@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Movers & Packers</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">
+        <span class="logo-icon">📦</span>
+        <span>MoveExpress</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/booking">Get Quote</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/admin">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="dashboard">
+    <div class="container">
+      <!-- Dashboard Header -->
+      <div class="dashboard-header">
+        <div>
+          <h1 style="color: var(--primary-color); margin-bottom: 5px;">Admin Dashboard</h1>
+          <p style="color: #999; margin: 0;">Manage all bookings and track revenue</p>
+        </div>
+      </div>
+
+      <!-- Statistics -->
+      <div id="statsContainer" class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Loading...</div>
+          <div class="stat-value">--</div>
+        </div>
+      </div>
+
+      <!-- Search and Filter -->
+      <div style="display: flex; gap: 15px; margin-bottom: 30px; flex-wrap: wrap;">
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Search by name, email, phone, or location..." 
+          style="flex: 1; min-width: 250px; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 14px;"
+        >
+        <select 
+          id="filterStatus" 
+          style="padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 14px;"
+        >
+          <option value="">All Statuses</option>
+          <option value="Pending">Pending</option>
+          <option value="Confirmed">Confirmed</option>
+          <option value="Completed">Completed</option>
+        </select>
+      </div>
+
+      <!-- Bookings Table -->
+      <div class="table-container">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Phone</th>
+              <th>Locations</th>
+              <th>Date</th>
+              <th>Service Type</th>
+              <th>Cost</th>
+              <th>Update Status</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="bookingsTableBody">
+            <tr>
+              <td colspan="9" style="text-align: center; padding: 30px;">Loading bookings...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About MoveExpress</h3>
+        <p>Your trusted moving partner for safe, reliable, and professional relocation services across the country.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/booking">Get Quote</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Info</h3>
+        <ul>
+          <li>📞 +91-800-1234-567</li>
+          <li>📧 info@moveexpress.com</li>
+          <li>📍 Bangalore, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 MoveExpress. All rights reserved. | Academic Project</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/validation.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
